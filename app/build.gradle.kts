@@ -7,7 +7,7 @@ plugins {
 
 android {
     namespace = "id.dhilzz.vyra"
-    compileSdk = 36
+    compileSdk = 37
 
     defaultConfig {
         applicationId = "id.dhilzz.vyra"
